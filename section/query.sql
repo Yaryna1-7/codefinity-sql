@@ -1,3 +1,3 @@
-SELECT  population
+SELECT region, capital
 FROM country
-ORDER BY population;
+ORDER BY region, capital;
