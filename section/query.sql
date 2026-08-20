@@ -1,2 +1,2 @@
-SELECT name
-FROM country;
+SELECT id, name
+FROM country
