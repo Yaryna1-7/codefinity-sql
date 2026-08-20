@@ -1,2 +1,2 @@
-SELECT id, name
-FROM country
+SELECT DISTINCT capital
+FROM country;
