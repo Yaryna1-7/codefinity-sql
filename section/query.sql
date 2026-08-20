@@ -1,3 +1,3 @@
-SELECT DISTINCT region
+SELECT  population
 FROM country
-LIMIT 4
+ORDER BY population;
